@@ -250,4 +250,17 @@ nav_order: 1
   </div>
 </div>
 
+<div class="team-card">
+  <img src="../assets/img/team_ogan.jpg" alt="Ogan Altug Okutan" width="150" height="200">
+  <div><strong>Ogan Altug Okutan</strong></div>
+  <div><em>Research Intern</em></div>
+  <div>2025–26</div>
+  <div>Soft Robotics for UAVs</div>
+  <div>Next position:</div>
+  <div>Undergraduate Studies at Middle East Technical University</div>
+  <div class="team-links">
+    <a href="https://www.linkedin.com/in/ogan-okutan/" class="fab fa-linkedin"></a>
+  </div>
+</div>
+
 </div>
