@@ -47,6 +47,19 @@ United Kingdom
 <li>
 <div class="row">
   <div class="col-sm-3 abbr">
+    <abbr class="badge rounded w-100">November 2026</abbr>
+    <img src="../assets/img/news/26_ieee_event.jpg" class="preview z-depth-1 rounded" width="100%" alt="Bahadir Kocer giving an invited talk at the IEEE Robotics Industry Bridge 2026">
+  </div>
+  <div class="col-sm-9">
+    <div class="title">Invited talk at the IEEE Robotics Industry Bridge 2026</div>
+    <p>On 12 November, Dr. Bahadir Kocer gave an invited talk at the IEEE Robotics Industry Bridge 2026, organised by the IEEE City St George's Robotics Society and the IEEE Westminster Student Branch at City St George's, University of London. The one-day event brought together researchers, industry professionals and students to explore the future of robotics and autonomous systems. Alongside the talk, it was a pleasure to join the panel and answer questions from such an engaged audience. Many thanks to the student organisers for a lively and welcoming event.</p>
+  </div>
+</div>
+</li>
+
+<li>
+<div class="row">
+  <div class="col-sm-3 abbr">
     <abbr class="badge rounded w-100">October 2026</abbr>
     <img src="../assets/img/news/26_seminar.jpg" class="preview z-depth-1 rounded" width="100%" alt="Bahadir Kocer presenting at the Drone International Symposium in Florence">
   </div>
