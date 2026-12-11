@@ -47,6 +47,19 @@ United Kingdom
 <li>
 <div class="row">
   <div class="col-sm-3 abbr">
+    <abbr class="badge rounded w-100">December 2026</abbr>
+    <img src="../assets/img/news/position_sampling.jpg" class="preview z-depth-1 rounded" width="100%" alt="TreeSpider drone flying beside a tree trunk">
+  </div>
+  <div class="col-sm-9">
+    <div class="title">We are hiring: postdoctoral position in aerial robotics for canopy sampling</div>
+    <p>We are looking for a postdoctoral researcher to join the group for 18 months from 1 March 2027. You will develop aerial robots that physically interact with forest canopies and collect samples from them, like our <a href="https://doi.org/10.1002/adrr.202500111">TreeSpider</a> drone pictured here, and take them from the lab into real forests. Applications close on 31 December 2026, and we review them as they arrive, so early applications are encouraged. You can find the full description and how to apply on our <a href="/join/#canopy-postdoc">Join Us</a> page; informal enquiries are always welcome.</p>
+  </div>
+</div>
+</li>
+
+<li>
+<div class="row">
+  <div class="col-sm-3 abbr">
     <abbr class="badge rounded w-100">November 2026</abbr>
     <img src="../assets/img/news/26_ieee_event.jpg" class="preview z-depth-1 rounded" width="100%" alt="Bahadir Kocer giving an invited talk at the IEEE Robotics Industry Bridge 2026">
   </div>

@@ -23,6 +23,67 @@ and identify where they fit best across the University.
 Funded positions will be posted here when a research project includes one. They are also advertised on the University's
 [jobs page](https://www.bristol.ac.uk/jobs/).
 
+### Open position: postdoc in aerial robotics for canopy sampling {#canopy-postdoc}
+
+We invite applications for an 18-month postdoctoral position in aerial robotics at the University of Bristol. Forest canopies
+host much of the world's terrestrial biodiversity, yet they remain one of the most challenging environments to access:
+sampling still relies on tree climbers, canopy cranes and even shotguns. You will develop aerial robots that physically
+interact with the canopy and collect samples from it, taking them from the lab into real forests.
+
+#### Summary
+
+- **Role:** Postdoctoral Research Associate in Aerial Robotics
+- **Duration:** 18 months, full-time
+- **Start:** 1 March 2027 (fixed)
+- **Salary:** spine points J35-J36 on the University of Bristol
+  [pay scale](https://www.bristol.ac.uk/media-library/sites/hr/documents/salaries/A-L-salary-scales.pdf), depending on experience
+- **Where:** Aerial Robotics Group, part of the [Flight Lab](https://flightlab.bristol.ac.uk/) and
+  [Bristol Robotics Laboratory](https://www.bristolroboticslab.com/), University of Bristol, UK
+- **Fieldwork:** initial trials at the University's Fenswood Farm, then in selected UK forests
+- **Deadline:** Thursday 31 December 2026, 23:59 GMT
+- **Interviews:** online, 7-8 January 2027
+
+#### Who we are looking for
+
+A hands-on roboticist who will design, build and fly these robots: developing control and perception for physical interaction
+and sampling in the canopy, and leading field trials and the associated group members.
+
+Essential:
+
+- PhD in robotics, engineering, computer science or a related field
+- Experience building and flying aerial robots
+- Exceptional communication skills, with the ability to lead and collaborate within a research team
+
+Desirable:
+
+- Aerial manipulation, perching or contact-based control
+- Experience of outdoor field trials, a drone pilot certificate
+- Curiosity about ecology and working with biologists
+
+#### Why join us
+
+- Real impact: your work feeds directly into an industrial consortium funded by Innovate UK
+- Excellent infrastructure: a motion-capture lab and many ready-to-fly platforms, with plenty of scope to design new mechanisms
+- Access to the Flight Lab and Bristol Robotics Laboratory facilities
+- Lead your own papers, with a travel budget and mentoring towards your next role
+- Strong health and safety support, so everyone can work safely in the lab and in the field
+
+#### How to apply
+
+Apply via email to b.kocer (at) bristol.ac.uk with the subject line "Canopy Postdoc Application - Your Name", attaching a
+single PDF with:
+
+- CV with publication list
+- One-page cover letter: why this project, and the robot project you are proudest of
+- Links to 1-3 videos of robots you have built or flown, if available
+- Contact details for 2-3 referees
+
+We review applications as they arrive, so early applications are encouraged. Informal enquiries are welcome. Applications
+will be used only for this recruitment, handled in line with the University of Bristol's data protection policy, and deleted
+when no longer needed.
+
+### Fellowship enquiries
+
 We also welcome enquiries from postdoctoral researchers who are interested in developing an externally funded fellowship
 application to join the group. Potential routes include:
 
